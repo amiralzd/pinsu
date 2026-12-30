@@ -1,0 +1,6 @@
+app/Modules/AdminNav/AdminNavProvider.php
+app/Modules/AdminNav/Panel.php
+resources/views/adminnav/layout.css
+resources/views/adminnav/nav.js
+resources/views/adminnav/panel.php
+resources/views/adminnav/rail.css

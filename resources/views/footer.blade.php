@@ -1,0 +1,5 @@
+<footer><div class="wrap"><div class="social"><a class="brand" href="{{ route('home') }}"><img src="{{ asset('assets/brand.png') }}" alt="">{{ config('app.name') }}</a> کشف کن، انتخاب کن<div><button id="backtop">بازگشت به بالا <i data-lucide="arrow-up"></i></button></div></div>
+<div class="columns"><div><h3>راهنمای محلی شما</h3><p>از کافه‌های اطراف تا خدمات روزمره، گزینه‌ها را کنار هم ببینید و با توجه به نیازتان انتخاب کنید.</p><a class="join" href="{{ route('submit') }}">ثبت کسب‌وکار <i data-lucide="arrow-left"></i></a></div>
+<div><h3>دسترسی سریع</h3><a href="{{ route('categories') }}">همه خدمات</a><a href="{{ route('journal') }}">مجله شهرها</a><a href="{{ route('help') }}">راهنما</a><a href="{{ route('contact') }}">تماس با ما</a><a href="{{ route('about') }}">درباره ما</a><a href="{{ route('terms') }}">شرایط استفاده</a></div>
+<div><h3>جست‌وجوهای محبوب</h3><div class="popular" id="popular"></div><button id="more" aria-expanded="false">مشاهده بیشتر</button></div></div>
+<small>نسخه نمایشی {{ config('app.name') }} · رزرو، پرداخت و ارسال اطلاعات واقعی انجام نمی‌شود.</small></div></footer>

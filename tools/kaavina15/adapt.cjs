@@ -1,0 +1,15 @@
+const fs=require('fs'),read=p=>fs.readFileSync(p,'utf8').replace(/\r\n/g,'\n')
+let s=read('public/assets/app-b14.js')
+function sub(a,b){if(!s.includes(a))throw Error('Missing B14 integration: '+a);s=s.replace(a,()=>b)}
+sub("r:0,v:0,listing:x","r:Number(window.kv15?.[x.id]?.score||0),v:Number(window.kv15?.[x.id]?.total||0),listing:x")
+sub("const score = x => x.listing?","const score = x => x.listing&&!x.v?")
+sub("if(['bookings','queue'].includes(k))","if(['reviews','unread'].includes(k))return location.assign('/owner/reviews?shop='+(baseData.listing10||'')+(k==='unread'?'&open=1':''));if(['bookings','queue'].includes(k))")
+sub("function reviews(short=false){","function reviews(short=false){if(!short)location.replace('/owner/reviews');return '<section class=\"ow-panel\"><a href=\"/owner/reviews?shop='+(baseData.listing10||'')+'\">مشاهده و پاسخ به دیدگاه‌ها ←</a></section>';")
+sub("'دیدگاه بی‌پاسخ',remaining()","'دیدگاه بی‌پاسخ',Number(window.count15?.[baseData.listing10]||0)")
+sub("const route=t=>t==='times'?","const route=t=>t==='notes'?'/account/reviews':t==='times'?")
+sub("if(!host)return;host.insertAdjacentHTML","if(!host)return;host.insertAdjacentHTML('afterbegin','<a class=\"primary\" href=\"/account/reviews\">نظرات من</a>'+(kv10.mine.some(x=>x.published)?'<a class=\"primary\" href=\"/owner/reviews\">نظرات مشتریان</a>':''));host.insertAdjacentHTML")
+sub("if(k==='note'){","if(k==='note'&&record(i).listing)return location.assign('/reviews/'+record(i).listing.id);if(k==='note'){")
+sub("params.get('next')==='submit'?url('submit')","/^\\d+$/.test(params.get('review')||'')?'/reviews/'+params.get('review'):params.get('next')==='submit'?url('submit')")
+new (require('vm').Script)(s)
+const f='public/assets/app-b15.js'
+if(fs.existsSync(f)){if(read(f)!==s)throw Error('Existing B15 bundle differs.')}else fs.writeFileSync(f,s,{flag:'wx'})

@@ -1,0 +1,16 @@
+body[data-kvnav]{--kn-width:254px;--kn-top:66px;margin-right:var(--kn-width)!important;padding-top:var(--kn-top)!important;box-sizing:border-box;min-width:0!important}
+html:has(body[data-kvnav]){scroll-padding-top:80px}
+body[data-kvnav]>.shell,body[data-kvnav]>.body{margin-right:0!important;min-width:0}
+body[data-kvnav]>header,body[data-kvnav]>.shell>header,body[data-kvnav]>.body>header,body[data-kvnav]>aside,body[data-kvnav]>#mask,body[data-kvnav]>#shade,body[data-kvnav]>#mobile,body[data-kvnav=home]>.bottom,body[data-kvnav=team]>a[href="/admin/tickets"]{display:none!important}
+body[data-kvnav] kv-admin-nav{display:block;position:fixed;inset:0;z-index:8000;pointer-events:none;direction:rtl}
+body[data-kvnav=team] #tabs,body[data-kvnav=identity] .tabs{display:flex!important;gap:8px;flex-wrap:wrap;margin:15px 0}
+body[data-kvnav=identity] .tabs{position:static!important}
+body[data-kvnav=identity] .tabs button{flex:1;min-width:80px;justify-content:center}
+body[data-kvnav=identity] .actions,body[data-kvnav=taxonomy] .actions{right:var(--kn-width)!important}
+body[data-kvnav=security]{padding-block-start:calc(var(--kn-top) + 15px)!important}
+body[data-kvnav=home] main{padding-bottom:22px}
+body[data-kvnav] main :is(.side,.preview,#summary,#detail).knsticky,body[data-kvnav] main .knsticky{top:calc(var(--kn-top) + 12px)!important}
+body[data-kvnav] main{min-width:0}
+@media(max-width:1259px){body[data-kvnav]{--kn-width:222px}}
+@media(max-width:975px){body[data-kvnav]{--kn-width:0px;--kn-top:60px}}
+@media(max-width:440px){body[data-kvnav=team] #tabs button{font-size:12px;padding:8px 3px}}

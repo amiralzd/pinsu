@@ -1,0 +1,15 @@
+const fs=require('fs'),read=p=>fs.readFileSync(p,'utf8').replace(/\r\n/g,'\n')
+let s=read('public/assets/app-b12.js')
+const start=s.indexOf('function ad(x) {'),end=s.indexOf("$('#editorial').innerHTML",start)
+if(start<0||end<=start||!s.slice(start,end).includes("$('#sponsor')"))throw Error('Missing B12 landing block')
+s=s.slice(0,start)+read('tools/kaavina13/home.js')+'\n        '+s.slice(end)
+s=s.replace(/^.*insert\('#adRow'.*$/gm,'')
+const anchor="const [k,v]=el.dataset.ow.split(':'),i=Number(v)"
+if(!s.includes(anchor))throw Error('Missing B12 owner actions')
+s=s.replace(anchor,()=>anchor+"\n            if(['ads','new','change'].includes(k))return location.assign('/account/ads'+(k==='new'?'?new=1':''))")
+s=s.replace("function ads(){", "function ads(){location.replace('/account/ads');return '';")
+s=s.replace("if(kv10.mine.some(x=>x.published))p.insertAdjacentHTML", "if(kv10.mine.some(x=>x.published))p.insertAdjacentHTML('afterbegin','<a class=\"primary\" style=\"margin:8px\" href=\"/account/ads\">مدیریت تبلیغات</a>');if(kv10.mine.some(x=>x.published))p.insertAdjacentHTML")
+s=s.replace("demo?'تبلیغ فعال':'تبلیغ ثبت‌شده',campaigns().filter(a=>!demo||a.active).length", "'تبلیغ ثبت‌شده',Number(window.kv13counts?.[baseData.listing10]||0)")
+new (require('vm').Script)(s)
+const f='public/assets/app-b13.js'
+if(fs.existsSync(f)){if(read(f)!==s)throw Error('Existing B13 bundle differs.')}else fs.writeFileSync(f,s,{flag:'wx'})

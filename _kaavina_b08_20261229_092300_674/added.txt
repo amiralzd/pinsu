@@ -1,0 +1,12 @@
+app/Modules/Locations/Install.php
+app/Modules/Locations/Locations.php
+app/Modules/Locations/LocationsProvider.php
+app/Modules/Locations/Theme.php
+database/kaavina08/2026_12_29_080000_locations.php
+resources/views/locations08/borders.json
+resources/views/locations08/index.php
+resources/views/locations08/style.css
+resources/views/locations08/ui.js
+tools/kaavina08/adapt.cjs
+tools/kaavina08/geo.js
+tools/kaavina08/seed.json

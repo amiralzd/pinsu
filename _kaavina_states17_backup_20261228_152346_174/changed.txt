@@ -1,0 +1,12 @@
+public/assets/states17.css
+public/assets/states17.js
+resources/views/errors/404.blade.php
+resources/views/errors/403.blade.php
+resources/views/errors/401.blade.php
+resources/views/errors/419.blade.php
+resources/views/errors/429.blade.php
+resources/views/errors/500.blade.php
+resources/views/errors/503.blade.php
+resources/views/errors/502.blade.php
+resources/views/errors/504.blade.php
+resources/views/layout.blade.php

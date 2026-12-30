@@ -1,0 +1,10 @@
+app/Modules/Journal/Desk.php
+app/Modules/Journal/Install.php
+app/Modules/Journal/JournalProvider.php
+app/Modules/Journal/Theme.php
+database/kaavina16/2026_12_29_160000_journal.php
+resources/views/journal16/index.php
+resources/views/journal16/style.css
+resources/views/journal16/ui.js
+tools/kaavina16/adapt.cjs
+tools/kaavina16/seed.json

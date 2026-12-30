@@ -1,0 +1,12 @@
+app/Modules/Taxonomy/Install.php
+app/Modules/Taxonomy/Taxonomy.php
+app/Modules/Taxonomy/TaxonomyProvider.php
+app/Modules/Taxonomy/Theme.php
+database/kaavina07/2026_12_28_070000_taxonomy.php
+resources/views/taxonomy07/index.php
+resources/views/taxonomy07/style.css
+resources/views/taxonomy07/ui.js
+tools/kaavina07/adapt.cjs
+tools/kaavina07/data.js
+tools/kaavina07/fields.js
+tools/kaavina07/seed.json

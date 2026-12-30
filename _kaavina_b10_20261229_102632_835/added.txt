@@ -1,0 +1,11 @@
+app/Modules/Directory/DirectoryProvider.php
+app/Modules/Directory/Install.php
+app/Modules/Directory/Listings.php
+app/Modules/Directory/Theme.php
+database/kaavina10/2026_12_29_100000_directory.php
+resources/views/directory10/index.php
+resources/views/directory10/public.blade.php
+resources/views/directory10/style.css
+resources/views/directory10/ui.js
+tools/kaavina10/adapt.cjs
+tools/kaavina10/public.js

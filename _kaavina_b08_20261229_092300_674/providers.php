@@ -1,0 +1,12 @@
+<?php
+
+use App\Providers\AppServiceProvider;
+
+return [
+    AppServiceProvider::class,
+    App\Modules\Core\CoreServiceProvider::class,
+    App\Modules\Team\TeamProvider::class,
+    App\Modules\Identity\IdentityProvider::class,
+    App\Modules\Builder\BuilderProvider::class,
+    App\Modules\Taxonomy\TaxonomyProvider::class,
+];

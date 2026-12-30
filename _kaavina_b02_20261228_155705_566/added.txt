@@ -1,0 +1,6 @@
+app/Modules/Admin/AdminServiceProvider.php
+app/Modules/Admin/Dashboard.php
+resources/views/kaavina02/admin.css
+resources/views/kaavina02/admin.js
+resources/views/kaavina02/index.php
+tests/Kaavina/AdminCheck.php

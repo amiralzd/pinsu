@@ -1,0 +1,10 @@
+app/Modules/Media/Desk.php
+app/Modules/Media/Install.php
+app/Modules/Media/MediaProvider.php
+app/Modules/Media/Theme.php
+database/kaavina21/2026_12_29_210000_media.php
+resources/views/media21/gallery.php
+resources/views/media21/index.php
+resources/views/media21/style.css
+resources/views/media21/ui.js
+resources/views/media21/viewer.js

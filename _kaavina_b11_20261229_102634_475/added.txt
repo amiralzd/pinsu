@@ -1,0 +1,10 @@
+app/Modules/Billing/Billing.php
+app/Modules/Billing/BillingProvider.php
+app/Modules/Billing/Bridge.php
+app/Modules/Billing/Install.php
+app/Modules/Billing/Theme.php
+database/kaavina11/2026_12_29_110000_billing.php
+resources/views/billing11/index.php
+resources/views/billing11/style.css
+resources/views/billing11/ui.js
+tools/kaavina11/adapt.cjs

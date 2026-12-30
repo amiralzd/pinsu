@@ -1,0 +1,9 @@
+app/Modules/Identity/Identity.php
+app/Modules/Identity/IdentityProvider.php
+app/Modules/Identity/Install.php
+app/Modules/Identity/Theme.php
+database/kaavina05/2026_12_28_050000_identity.php
+resources/views/identity05/index.php
+resources/views/identity05/public.js
+resources/views/identity05/style.css
+resources/views/identity05/ui.js

@@ -1,0 +1,8 @@
+app/Modules/Live/Desk.php
+app/Modules/Live/LiveProvider.php
+app/Modules/Live/Install.php
+resources/views/live29/style.css
+resources/views/live29/ui.js
+resources/views/live29/home.php
+resources/views/live29/index.php
+public/assets/app-b29.js

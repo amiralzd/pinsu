@@ -1,0 +1,9 @@
+app/Modules/Analytics/AnalyticsProvider.php
+app/Modules/Analytics/Desk.php
+app/Modules/Analytics/Install.php
+app/Modules/Analytics/Track.php
+database/kaavina22/2026_12_29_220000_analytics.php
+resources/views/analytics22/index.php
+resources/views/analytics22/style.css
+resources/views/analytics22/track.js
+resources/views/analytics22/ui.js

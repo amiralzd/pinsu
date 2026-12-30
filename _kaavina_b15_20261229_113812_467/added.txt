@@ -1,0 +1,9 @@
+app/Modules/Reviews/Desk.php
+app/Modules/Reviews/Install.php
+app/Modules/Reviews/ReviewsProvider.php
+app/Modules/Reviews/Theme.php
+database/kaavina15/2026_12_29_150000_reviews.php
+resources/views/reviews15/index.php
+resources/views/reviews15/style.css
+resources/views/reviews15/ui.js
+tools/kaavina15/adapt.cjs

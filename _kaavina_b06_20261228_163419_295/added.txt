@@ -1,0 +1,9 @@
+app/Modules/Builder/Builder.php
+app/Modules/Builder/BuilderProvider.php
+app/Modules/Builder/Install.php
+app/Modules/Builder/Theme.php
+database/kaavina06/2026_12_28_060000_builder.php
+resources/views/builder06/index.php
+resources/views/builder06/live.js
+resources/views/builder06/style.css
+resources/views/builder06/ui.js

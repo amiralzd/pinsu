@@ -1,0 +1,10 @@
+app/Modules/Reservations/Calendar.php
+app/Modules/Reservations/Desk.php
+app/Modules/Reservations/Install.php
+app/Modules/Reservations/ReservationsProvider.php
+app/Modules/Reservations/Theme.php
+database/kaavina14/2026_12_29_140000_reservations.php
+resources/views/reservations14/index.php
+resources/views/reservations14/style.css
+resources/views/reservations14/ui.js
+tools/kaavina14/adapt.cjs

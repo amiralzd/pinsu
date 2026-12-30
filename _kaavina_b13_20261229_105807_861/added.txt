@@ -1,0 +1,12 @@
+app/Modules/Advertising/AdvertisingProvider.php
+app/Modules/Advertising/Delivery.php
+app/Modules/Advertising/Install.php
+app/Modules/Advertising/Studio.php
+app/Modules/Advertising/Theme.php
+database/kaavina13/2026_12_29_130000_ads.php
+resources/views/ads13/banner.css
+resources/views/ads13/index.php
+resources/views/ads13/style.css
+resources/views/ads13/ui.js
+tools/kaavina13/adapt.cjs
+tools/kaavina13/home.js

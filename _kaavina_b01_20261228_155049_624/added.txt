@@ -1,0 +1,15 @@
+app/Modules/Core/Console/Manage.php
+app/Modules/Core/Console/Setup.php
+app/Modules/Core/CoreServiceProvider.php
+app/Modules/Core/Http/CoreController.php
+app/Modules/Core/Http/SiteOptions.php
+app/Modules/Core/Registry.php
+config/kaavina.php
+database/migrations/2026_12_28_010001_create_kv_modules.php
+database/migrations/2026_12_28_010002_create_kv_settings.php
+database/migrations/2026_12_28_010003_create_kv_events.php
+database/seeders/KaavinaCoreSeeder.php
+docs/KAAVINA-B01.md
+resources/views/kaavina/status.blade.php
+routes/kaavina.php
+tests/Kaavina/CoreCheck.php

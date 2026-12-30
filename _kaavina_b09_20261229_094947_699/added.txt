@@ -1,0 +1,14 @@
+app/Modules/People/Code.php
+app/Modules/People/Guard.php
+app/Modules/People/Install.php
+app/Modules/People/Member.php
+app/Modules/People/People.php
+app/Modules/People/PeopleProvider.php
+app/Modules/People/Theme.php
+database/kaavina09/2026_12_29_090000_people.php
+resources/views/people09/index.php
+resources/views/people09/style.css
+resources/views/people09/ui.js
+tools/kaavina09/adapt.cjs
+tools/kaavina09/public.js
+tools/kaavina09/request.js

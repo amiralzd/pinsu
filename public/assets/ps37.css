@@ -1,0 +1,171 @@
+/* Only the site identity. Business logos stay intact. */
+html body :is(header .top .brand,header.kn3 .brand,footer .fLogo,footer .brand,[data-ps37-lockup]){
+  font-size:0!important;line-height:1!important;gap:0!important;flex-shrink:0;
+}
+html body :is(header .top .brand,header.kn3 .brand,footer .fLogo,footer .brand,[data-ps37-lockup]) img{
+  content:url("/assets/ps37-day.webp")!important;display:block!important;object-fit:contain!important;
+  width:clamp(103px,9vw,129px)!important;height:auto!important;aspect-ratio:304/126;
+  max-width:100%!important;max-height:52px!important;filter:none!important;box-shadow:none!important;
+  padding:0!important;background:transparent!important;border-radius:0!important;border:0!important;
+}
+html body[data-page=home]>header:not(.btCompact):not(.kg-lift) .top .brand img,
+html body footer.f13 .fLogo img,html body [data-ps37-lockup=night] img{content:url("/assets/ps37-night.webp")!important}
+html body :is(header .top .brand,header.kn3 .brand,footer .fLogo,footer .brand,[data-ps37-lockup])>:is(b,span,strong):not(:has(img)){display:none!important}
+@media(max-width:760px){html body header .top .brand img,html body header.kn3 .brand img{width:98px!important;max-height:41px!important}}
+/* Keep the OS picker, replace just its arrow. */
+html body select:not([multiple]):is(:not([size]),[size="0"],[size="1"]):not([data-native-arrow]){
+  box-sizing:border-box!important;min-inline-size:0;max-inline-size:100%;
+  appearance:none!important;-webkit-appearance:none!important;
+  background-image:var(--ps37-chevron,url("/assets/ps37-arrow.svg"))!important;
+  background-position:left 13px center!important;background-repeat:no-repeat!important;
+  background-size:17px 17px!important;background-origin:padding-box!important;
+  padding-left:39px!important;padding-right:13px!important;
+  text-overflow:ellipsis;cursor:pointer;
+}
+html body select:dir(ltr):not([multiple]):is(:not([size]),[size="0"],[size="1"]):not([data-native-arrow]){
+  padding-right:39px!important;padding-left:13px!important;background-position:right 13px center!important;
+}
+html body :is(#atlas,.kg-city-map-actions,.o11 .ow-select) select,html body select[data-ps37-light],html body #atlas select{
+  --ps37-chevron:url("/assets/ps37-arrow-light.svg");
+}
+html body #atlas .loc label{min-width:0}
+html body #atlas .loc select:is(.province,.town){width:100%;direction:rtl;min-height:46px;line-height:1.55}
+@media(max-width:520px){
+ html body #atlas .loc select:is(.province,.town){padding-inline:10px 32px!important;background-position:left 9px center!important;background-size:16px!important}
+}
+html body :where(a,button,label,[role=button])>svg:is(.lucide,[data-lucide]){flex-shrink:0;vertical-align:middle;overflow:visible}
+html body [data-ps37-square]{align-items:center!important;justify-content:center!important;line-height:1!important;padding:0!important}
+html body [data-ps37-square]>svg{display:block;margin:auto!important;max-width:76%;max-height:76%;flex:none;overflow:visible}
+html body :is(header.kn3 .actions button,.kn3 .top>button,.kn3dock button,.kn3dock a) svg{flex:none;overflow:visible;margin-block:0}
+html body :is(.kn3 #kn-location,.kn3 [data-open=place],.kn3 .query button){align-items:center}
+html body .kn3 :is(.lucide-chevron-down,.lucide-chevron-up){margin:0;flex:none;width:16px;height:16px}
+@media(hover:hover) and (pointer:fine){
+ :where(a[href],button:not(:disabled),[role=button],select:enabled,.kv-place,.biz,.qCard,.ctCard,.homeTrust>div,.me-card,.j8-tile,.paid,.card,.panel,article){
+   transition:color .19s ease,background-color .19s ease,border-color .2s ease,box-shadow .22s ease;
+ }
+ html body :is(.kv-place,.biz,.qCard,.ctCard,.homeTrust>div,.me-card,.j8-tile,.paid,.sectors button,.card,.panel,article):hover{
+   box-shadow:inset 0 0 0 1px #1ac4ae66,0 6px 24px #102e4c15!important;
+ }
+ html body :is(button:enabled,[role=button],select:enabled,a.btn,.actions a,.primary):not(.kg-business-map-marker):hover{
+   box-shadow:inset 0 0 0 1px #32cbb487,0 0 15px #1abbad26;
+ }
+ html body :is(header,footer) a[href]:not(.brand,.fLogo):hover{color:#0fae9a}
+ html body[data-page=home]>header:not(.btCompact,.kg-lift) a[href]:hover,html body .f13 a[href]:hover{color:#79f6dc}
+}
+:where(a,button,select):focus-visible{outline:2px solid #0ca991;outline-offset:3px}
+@media(forced-colors:active){html body select:not([multiple]):is(:not([size]),[size="0"],[size="1"]):not([data-native-arrow]){appearance:auto!important;background-image:none!important}}
+
+/* Pinsu quiet menu 40 */
+html body #btMega .btSide{background:#f8fafc!important}
+html body #btMega .btSide button,html body .btAcc details>summary{
+ background:transparent!important;color:#374d63!important;box-shadow:none!important;
+ font-weight:400!important;transform:none!important;translate:none!important;
+ transition:background-color .17s ease,color .17s ease,box-shadow .17s ease!important;
+}
+html body #btMega .btSide button[aria-pressed=true],html body .btAcc details[open]>summary{
+ background:#e9f3f3!important;color:#154847!important;box-shadow:inset -3px 0 #408d85!important;
+}
+html body :is(#btMega .btSide button,.btAcc summary) .kv7ico{
+ display:inline-grid!important;place-items:center!important;flex:0 0 32px!important;width:32px!important;height:32px!important;
+ padding:0!important;border-radius:10px!important;box-shadow:none!important;
+ color:var(--kv7,#3d6370)!important;background:color-mix(in srgb,var(--kv7,#3d6370) 7%,white)!important
+}
+html body :is(#btMega .btSide button,.btAcc summary) .kv7ico>:is(svg,img){
+ width:18px!important;height:18px!important;object-fit:contain!important;margin:0!important;
+ position:static!important;transform:none!important;translate:none!important;color:inherit!important
+}
+html body #btMega .btSide button>svg:last-child{transform:none!important;translate:none!important;color:#62798c!important}
+html body :is(#btMega,.btAcc,.k6hits) .btList a[href]{
+ color:#334b60!important;background:transparent!important;border-radius:8px!important;
+ box-shadow:none!important;text-decoration:none!important;transform:none!important;translate:none!important;
+ transition:background-color .16s ease,color .16s ease!important
+}
+html body :is(#btMega,.btAcc,.k6hits) .btList a[href]::before{
+ background:#a6bcbe!important;width:4px!important;height:4px!important;transition:background-color .16s ease!important
+}
+html body #btMega .btTitle .dLink[href]{color:#173853!important;text-decoration:none!important}
+@media (hover:hover) and (pointer:fine){
+ html body #btMega .btSide button:not([aria-pressed=true]):hover,html body .btAcc details:not([open])>summary:hover{
+  background:#eff3f7!important;color:#233f53!important;box-shadow:none!important
+ }
+ html body :is(#btMega,.btAcc,.k6hits) .btList a[href]:hover{
+  background:#f0f6f6!important;color:#164e4c!important
+ }
+ html body :is(#btMega,.btAcc,.k6hits) .btList a[href]:hover::before{background:#42847e!important}
+ html body #btMega .btTitle .dLink[href]:hover{color:#205d59!important}
+}
+html body :is(#btMega,.btAcc,.k6hits) :is(a,button,summary):focus-visible{
+ outline:2px solid #347a76!important;outline-offset:-2px!important;color:#154847!important
+}
+html body :is(#btMega,.btAcc,.k6hits) .btList a[href]:active{background:#e5f1ef!important;color:#144e49!important}
+@media(prefers-reduced-motion:reduce){
+ html body :is(#btMega,.btAcc,.k6hits) :is(a,summary,button,a::before){transition:none!important}
+}
+/* End Pinsu quiet menu 40 */
+
+/* Pinsu mobile touch 43 */
+@media(max-width:768px),(pointer:coarse){
+ html body[data-page=home] .landing .bar.kh-heading>button,
+ html body[data-page=home] .landing .bar>a,
+ html body[data-page=home] .landing .kv-local>button,
+ html body[data-page=home] .landing .bar .ctrl>a{
+  min-block-size:44px!important;min-inline-size:44px!important;
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  padding-block:5px!important;line-height:1.55!important;box-sizing:border-box!important;touch-action:manipulation;
+ }
+ html body[data-page=home] .landing :is(.bar,.kv-local){flex-wrap:wrap;row-gap:2px}
+ html body[data-page=home] .landing .bar h2{min-width:0}
+ html body[data-page=home] .landing .bar .ctrl{flex-shrink:0;max-width:100%}
+ html body .dock [data-open=cats]{touch-action:manipulation;min-block-size:44px}
+}
+
+/* Pinsu responsive 44 */
+:root{--pinsu-ui-version:44}
+body:is([data-kvnav=people],[data-kvnav=directory]) nav button::after,
+body[data-kvnav=tickets] #counts .on::after{
+ inset:0;width:auto;height:auto;border:0;border-radius:inherit;box-shadow:none;pointer-events:none;
+ background:radial-gradient(circle at 12px 14px,transparent 53px,#ffffff31 54px 55px,#ffffff10 56px 69px,#ffffff09 70px 84px,transparent 85px)
+}
+body[data-kvnav=health] details>summary>svg:last-child{
+ width:16px!important;height:16px!important;place-self:center;margin:0!important;flex:none
+}
+body[data-kvnav=payments] .box>#tabs button{flex:none;min-height:44px}
+@media(max-width:768px){
+ body[data-kvnav=payments] .box>#tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:8px;white-space:normal;align-items:stretch}
+ body[data-kvnav=payments] .box>#tabs>button{padding:6px 2px;white-space:normal;overflow-wrap:anywhere;line-height:1.55;min-width:0;justify-content:center;text-align:center}
+ html body[data-kvnav] :is(div,td,section)>button:not([hidden]),
+ html body:not([data-page]) :is(.field,.title,#tabs,.actions,.filters,.line,.tools,.switch,.bar,div:not([class]))>button,
+ html body .field>button:has(>svg),
+ html body header.kn3 :is(.query>button,nav.wrap>a),
+ html body :is(.j8-rail,.a7-foot,.ctCrumb,.dKicker,.dBar)>a,
+ html body:not([data-page]) div:not([class])>a[href]{
+ min-height:36px!important;min-width:32px!important;box-sizing:border-box;touch-action:manipulation
+ }
+ html body[data-kvnav=taxonomy] .node>button{min-width:26px!important;min-height:32px!important}
+ html body :is(.ctCrumb,.dKicker,.dBar)>a,html body header.kn3 nav.wrap>a{display:inline-flex;align-items:center}
+ html body .j8-dots{gap:1px;flex-wrap:wrap;justify-content:center}
+ html body .j8-dots button{min-width:26px!important;min-height:36px!important;justify-content:center;align-items:center}
+ html body .j8-controls{gap:4px;flex-wrap:wrap}
+}
+
+/* Pinsu responsive 45 */
+:root{--pinsu-ui-version:45}
+html body header nav>button#refresh{
+ min-width:44px!important;min-height:44px!important;flex:none;
+ align-items:center;justify-content:center;box-sizing:border-box;touch-action:manipulation
+}
+body:not([data-kvnav]) #counts>button.on::after{
+ inset:0;width:auto;height:auto;border:0;border-radius:inherit;box-shadow:none;pointer-events:none;
+ background:radial-gradient(circle at 18px -10px,transparent 58px,#ffffff31 59px 60px,#ffffff10 61px 74px,#ffffff09 75px 90px,transparent 91px)
+}
+body:not([data-kvnav]) .dash:has(>#balance) + .box>#tabs>button[data-tab]{flex:none;min-height:44px}
+@media(max-width:768px){
+ html body:not([data-kvnav]) .box>#tabs:has(>button[data-tab]){
+ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:8px;
+ white-space:normal;align-items:stretch
+ }
+ html body:not([data-kvnav]) .box>#tabs>button[data-tab]{
+ min-height:44px!important;min-width:0!important;padding:6px 2px;white-space:normal;
+ overflow-wrap:anywhere;line-height:1.55;justify-content:center;text-align:center
+ }
+}

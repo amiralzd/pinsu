@@ -1,0 +1,12 @@
+app/Modules/Tours/Desk.php
+app/Modules/Tours/Install.php
+app/Modules/Tours/Theme.php
+app/Modules/Tours/ToursProvider.php
+database/kaavina26/2026_12_29_260000_tours.php
+resources/views/tours26/index.php
+resources/views/tours26/public.php
+resources/views/tours26/style.css
+resources/views/tours26/ui.js
+resources/views/tours26/view.css
+resources/views/tours26/view.php
+resources/views/tours26/viewer.js

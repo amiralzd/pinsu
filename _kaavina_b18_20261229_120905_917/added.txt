@@ -1,0 +1,9 @@
+app/Modules/Tickets/Desk.php
+app/Modules/Tickets/Install.php
+app/Modules/Tickets/Theme.php
+app/Modules/Tickets/TicketsProvider.php
+database/kaavina18/2026_12_29_180000_tickets.php
+resources/views/tickets18/index.php
+resources/views/tickets18/style.css
+resources/views/tickets18/ui.js
+tools/kaavina18/adapt.cjs

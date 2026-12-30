@@ -1,0 +1,9 @@
+app/Modules/Alerts/AlertsProvider.php
+app/Modules/Alerts/Inbox.php
+app/Modules/Alerts/Install.php
+app/Modules/Alerts/Theme.php
+database/kaavina19/2026_12_29_190000_alerts.php
+resources/views/alerts19/index.php
+resources/views/alerts19/style.css
+resources/views/alerts19/ui.js
+tools/kaavina19/adapt.cjs

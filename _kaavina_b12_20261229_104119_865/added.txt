@@ -1,0 +1,14 @@
+app/Modules/Payments/Checkout.php
+app/Modules/Payments/Desk.php
+app/Modules/Payments/Draft.php
+app/Modules/Payments/Gateway.php
+app/Modules/Payments/Install.php
+app/Modules/Payments/Ledger.php
+app/Modules/Payments/PaymentsProvider.php
+app/Modules/Payments/Theme.php
+config/kaavina12.php
+database/kaavina12/2026_12_29_120000_payments.php
+resources/views/payments12/index.php
+resources/views/payments12/style.css
+resources/views/payments12/ui.js
+tools/kaavina12/adapt.cjs

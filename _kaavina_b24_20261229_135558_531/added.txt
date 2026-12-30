@@ -1,0 +1,9 @@
+app/Modules/Sms/Desk.php
+app/Modules/Sms/Engine.php
+app/Modules/Sms/Hook.php
+app/Modules/Sms/SmsProvider.php
+app/Modules/Sms/Tick.php
+database/kaavina24/2026_12_29_240000_sms.php
+resources/views/sms24/index.php
+resources/views/sms24/style.css
+resources/views/sms24/ui.js

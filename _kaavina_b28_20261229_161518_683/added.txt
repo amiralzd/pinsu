@@ -1,0 +1,8 @@
+app/Modules/Bridge/Desk.php
+app/Modules/Bridge/BridgeProvider.php
+app/Modules/Bridge/Install.php
+app/Modules/Bridge/PublicView.php
+resources/views/bridge28/style.css
+resources/views/bridge28/ui.js
+resources/views/bridge28/public.php
+resources/views/bridge28/index.php

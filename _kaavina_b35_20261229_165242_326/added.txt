@@ -1,0 +1,12 @@
+app/Modules/Release/Portal.php
+app/Modules/Release/StageGate.php
+app/Modules/Release/ReleaseProvider.php
+app/Modules/Release/Install.php
+app/Modules/Release/Basket.php
+app/Modules/Release/Stage.php
+resources/views/release35/add.js
+resources/views/release35/style.css
+resources/views/release35/ui.js
+resources/views/release35/index.php
+public/assets/portal35.css
+public/assets/app-b35.js

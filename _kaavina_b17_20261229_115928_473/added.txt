@@ -1,0 +1,10 @@
+app/Modules/Pages/Desk.php
+app/Modules/Pages/Install.php
+app/Modules/Pages/PagesProvider.php
+app/Modules/Pages/Theme.php
+database/kaavina17/2026_12_29_170000_pages.php
+resources/views/pages17/index.php
+resources/views/pages17/style.css
+resources/views/pages17/ui.js
+tools/kaavina17/adapt.cjs
+tools/kaavina17/seed.json

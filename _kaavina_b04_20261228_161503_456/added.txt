@@ -1,0 +1,10 @@
+app/Modules/Team/Access.php
+app/Modules/Team/Management.php
+app/Modules/Team/TeamProvider.php
+app/Modules/Team/Ticket.php
+database/kaavina04/2026_12_28_040000_team.php
+resources/views/team04/auth.js
+resources/views/team04/auth.php
+resources/views/team04/index.php
+resources/views/team04/style.css
+resources/views/team04/ui.js

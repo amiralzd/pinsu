@@ -1,0 +1,10 @@
+app/Modules/Seo/Alias.php
+app/Modules/Seo/Desk.php
+app/Modules/Seo/Install.php
+app/Modules/Seo/SeoProvider.php
+app/Modules/Seo/Theme.php
+database/kaavina20/2026_12_29_200000_seo.php
+resources/views/seo20/index.php
+resources/views/seo20/style.css
+resources/views/seo20/ui.js
+tools/kaavina20/adapt.cjs

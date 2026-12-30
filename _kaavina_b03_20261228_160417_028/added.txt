@@ -1,0 +1,11 @@
+app/Modules/Access/Access.php
+app/Modules/Access/AccessProvider.php
+app/Modules/Access/LocalOnly.php
+app/Modules/Access/Otp.php
+app/Modules/Access/Ticket.php
+database/kaavina03/2026_12_28_030000_create_kv_access.php
+resources/views/access03/page.php
+resources/views/access03/qr-license.txt
+resources/views/access03/qr.js
+resources/views/access03/style.css
+resources/views/access03/ui.js

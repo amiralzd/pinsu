@@ -1,0 +1,8 @@
+app/Modules/Audit/AuditProvider.php
+app/Modules/Audit/Desk.php
+app/Modules/Audit/Install.php
+app/Modules/Audit/Record.php
+database/kaavina25/2026_12_29_250000_audit.php
+resources/views/audit25/index.php
+resources/views/audit25/style.css
+resources/views/audit25/ui.js

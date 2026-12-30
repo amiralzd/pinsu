@@ -1,0 +1,8 @@
+.space26{isolation:isolate;position:relative;overflow:hidden;border-radius:21px;height:clamp(290px,32vw,440px);background:radial-gradient(ellipse at 68% 30%,#3b4873,#152245 65%);color:white;direction:rtl}
+.space26 canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .55s}.space26 canvas:active{cursor:grabbing}.space26[data-ready=no] canvas{opacity:0}
+.space26 output{position:absolute;inset:43% 0 auto;text-align:center;pointer-events:none;color:#eee;font-size:14px}
+.ctrl26,.mark26{position:absolute;display:flex;align-items:center;padding:5px;border:1px solid #ffffff3d;background:#101b39c9;backdrop-filter:blur(13px);border-radius:16px;box-shadow:0 6px 24px #16234225}
+.ctrl26{left:16px;bottom:16px;gap:3px}.mark26{top:16px;right:16px;padding:5px 15px;color:#93ffea;font-weight:bold;direction:ltr}
+.ctrl26 button{font:inherit;font-size:20px;min-width:40px;height:39px;border:0;border-radius:11px;color:white;background:transparent;cursor:pointer;padding:0 9px}.ctrl26 button:first-child{background:#ffffff24;font-size:13px}.ctrl26 button:hover,.ctrl26 button[aria-pressed=true]{color:#102342;background:#7ce6d6}
+.space26:fullscreen,.space26.big26{position:fixed;inset:0;width:100vw;height:100dvh;border-radius:0;z-index:20000}
+@media(prefers-reduced-motion:reduce){.space26 canvas{transition:none}}

@@ -1,0 +1,2 @@
+<div class="space26" dir="rtl"><canvas tabindex="0" aria-label="برای چرخاندن نما بکشید یا از کلیدهای جهت استفاده کنید"></canvas><output>در حال بارگیری</output>
+<div class="mark26">۳۶۰°</div><div class="ctrl26"><button type="button" data-do="play">چرخش</button><button type="button" data-do="in" aria-label="بزرگ‌نمایی">＋</button><button type="button" data-do="out" aria-label="کوچک‌نمایی">−</button><button type="button" data-do="full" aria-label="تمام صفحه">⛶</button></div></div>
